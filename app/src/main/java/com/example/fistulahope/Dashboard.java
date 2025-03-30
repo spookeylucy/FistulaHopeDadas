@@ -13,7 +13,7 @@ import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
 public class Dashboard extends AppCompatActivity {
-    Button doctor,donate,support,register;
+    Button doctor,donate,support,register,info;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -25,6 +25,15 @@ public class Dashboard extends AppCompatActivity {
         doctor=(Button)findViewById(R.id.button2);
         support=(Button)findViewById(R.id.button3);
         register=(Button)findViewById(R.id.button4);
+        info=(Button)findViewById(R.id.info);
+
+        info.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                Intent info=new Intent(Intent.ACTION_VIEW, Uri.parse("https://www.unfpa.org/obstetric-fistula"));
+                startActivity(info);
+            }
+        });
 
         doctor.setOnClickListener(new View.OnClickListener() {
             @Override

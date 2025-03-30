@@ -3,6 +3,15 @@
     <string name="wait">loading please wait...</string>
     <string name="support">click here for support group</string>
     <string name="donate">click here to donate</string>
-    <string name="doctor">Doctor</string>
+    <string name="doctor">Available Doctors</string>
     <string name="Register">click here to register</string>
+    <string name="form">please fill out the form below</string>
+    <string name="name">please enter your name</string>
+    <string name="email">enter you email</string>
+    <string name="phone">enter your phone number</string>
+    <string name="reset">reset</string>
+    <string name="submit">submit </string>
+    <string name="condition">condition</string>
+    <string name="location">enter your county</string>
+    <string name="info">information on fistula</string>
 </resources>

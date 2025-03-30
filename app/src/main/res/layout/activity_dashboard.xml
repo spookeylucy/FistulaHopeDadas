@@ -9,6 +9,12 @@
     android:layout_height="match_parent"
     tools:context=".Dashboard">
 
+    <ImageView
+        android:id="@+id/image"
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        app:srcCompat="@drawable/fistula"/>
+
     <Button
         android:id="@+id/button"
         android:layout_width="match_parent"
@@ -38,6 +44,14 @@
         android:text="@string/support"
         tools:layout_editor_absoluteX="67dp"
         tools:layout_editor_absoluteY="262dp" />
+    <Button
+        android:id="@+id/info"
+        android:layout_width="match_parent"
+        android:layout_height="49dp"
+        android:text="@string/info"
+        android:layout_marginBottom="16dp"
+        tools:layout_editor_absoluteX="67dp"
+        tools:layout_editor_absoluteY="262dp"/>
 
     <Button
         android:id="@+id/button4"
