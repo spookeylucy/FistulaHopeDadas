@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Fistulahope</string>
+    <string name="wait">loading please wait...</string>
+    <string name="support">click here for support group</string>
+    <string name="donate">click here to donate</string>
+    <string name="doctor">Doctor</string>
+    <string name="Register">click here to register</string>
+</resources>
